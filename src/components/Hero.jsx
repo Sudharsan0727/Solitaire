@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import PhoneInputField from './PhoneInputField';
-import heroBg from '../assets/img/Solitari_banner.jpg';
+import heroBg from '../assets/img/Solitaire.jpeg';
 import heroMobileBg from '../assets/img/Solitari_Mobilebannerjpg.jpg';
 import { submitLead } from '../utils/submitLead';
 import SuccessModal from './SuccessModal';
